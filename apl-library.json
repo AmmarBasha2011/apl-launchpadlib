@@ -1,20 +1,20 @@
 {
-  "name": "launchpadlib",
-  "package": "launchpadlib",
-  "version": "1.0.0",
-  "title": "مكتبة launchpadlib — مكتبة launchpadlib للغة APL للغة APL",
-  "description": "مكتبة launchpadlib للغة APL. كلمات عربية للغة APL تلف حزمة launchpadlib.",
-  "entry": "launchpadlib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "launchpadlib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "launchpadlib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-launchpadlib"
+ "name": "launchpadlib",
+ "package": "launchpadlib",
+ "version": "1.0.0",
+ "title": "مكتبة launchpadlib للغة APL",
+ "description": "مكتبة launchpadlib للغة APL. كلمات عربية للغة APL تلف حزمة launchpadlib.",
+ "entry": "launchpadlib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "launchpadlib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "launchpadlib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-launchpadlib"
 }
